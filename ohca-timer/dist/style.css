@@ -10,7 +10,7 @@ h1{grid-column:1/-1;font-size:1rem}
 h2{font-size:1.125rem;margin-bottom:.75rem}
 header p,.muted{color:var(--muted)}
 .clocks{display:flex;gap:.45rem;color:var(--muted);font-size:.875rem}
-.clocks > div{display:flex;align-items:baseline;gap:.3rem;padding:.4rem .5rem;border-radius:.5rem;background:#f0efed}
+.clocks > div{display:flex;align-items:baseline;gap:.3rem;padding:.4rem .5rem;border-radius:999px;background:#f0efed}
 .clocks strong{color:var(--accent);font-size:1.1rem;font-variant-numeric:tabular-nums}
 nav,.row{display:flex;align-items:end;flex-wrap:wrap;gap:.65rem}
 nav{gap:.5rem}
