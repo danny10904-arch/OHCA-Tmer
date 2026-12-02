@@ -13,8 +13,8 @@ header p,.muted{color:var(--muted)}
 .clocks > div{display:flex;align-items:baseline;gap:.3rem;padding:.4rem .5rem;border-radius:.5rem;background:#f0efed}
 .clocks strong{color:var(--accent);font-size:1.1rem;font-variant-numeric:tabular-nums}
 nav,.row{display:flex;align-items:end;flex-wrap:wrap;gap:.65rem}
-nav{gap:.5rem}
-nav button{padding:11px 14px;border:0;border-radius:999px;font-weight:700}
+nav{gap:.35rem}
+nav button{padding-inline:.55rem}
 section{margin-top:1rem}
 button,input,select{font:inherit;border:1px solid var(--line);border-radius:.55rem;color:inherit;background:#fff;min-height:2.75rem;padding:.55rem .8rem}
 button{cursor:pointer;touch-action:manipulation}
@@ -24,16 +24,16 @@ button:disabled{opacity:.55;cursor:default}
 .primary{background:#18232e;color:#fff;font-weight:bold}
 .primary:hover{background:#303f50}
 #rosc,#arrival{color:#fff;border-color:transparent;font-weight:bold}
-#rosc{background:linear-gradient(135deg,#146b3a,#1ea65a)}
+#rosc{background:linear-gradient(135deg,#146b3a,#1e9955)}
+#rosc:hover{background:#125c38}
 #arrival{background:linear-gradient(135deg,#8b0d21,#b1232d)}
-#reset{background:rgba(255,255,255,.88);box-shadow:inset 0 0 0 1px rgba(23,33,43,.08)}
-nav button:not(:disabled):hover{filter:brightness(.94)}
+#arrival:hover{background:#831121}
 .actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:min(100%,560px);margin-inline:auto;padding:0;border:0;background:none}
-.tile{display:flex;flex-direction:column;justify-content:center;align-items:stretch;min-width:0;min-height:150px;padding:14px 16px;text-align:left;overflow-wrap:anywhere;border:0;border-radius:22px;background:var(--tile);color:#fff;box-shadow:0 14px 36px rgba(42,46,58,.14);user-select:none}
-#epi{--tile:linear-gradient(135deg,#8b0d21,#c12633 52%,#e44a4e)}
-#amio{--tile:linear-gradient(135deg,#0d5364,#19758b 52%,#3ea0a9)}
-#iv{--tile:linear-gradient(135deg,#6b4114,#8e5c26 52%,#b98144)}
-#rhythm{--tile:linear-gradient(135deg,#202735,#34455f 52%,#4a6a8e)}
+.tile{display:flex;flex-direction:column;justify-content:center;align-items:stretch;min-width:0;min-height:150px;padding:14px 16px;text-align:left;overflow-wrap:anywhere;border:0;border-radius:22px;background:var(--tile);color:#fff;user-select:none}
+#epi{--tile:linear-gradient(135deg,#8b0d21,#c12633 60%,#da3e46)}
+#amio{--tile:linear-gradient(135deg,#0d5364,#19758b 60%,#2d8591)}
+#iv{--tile:linear-gradient(135deg,#6b4114,#8e5c26 60%,#a36b34)}
+#rhythm{--tile:linear-gradient(135deg,#202735,#34455f 60%,#4a6a8e)}
 .tile:hover{background:var(--tile);filter:brightness(.9)}
 .tile > span:first-child{font-weight:900;line-height:1.45}
 .drug-meta{display:flex;align-items:center;justify-content:space-between;gap:.15rem}
@@ -60,8 +60,8 @@ label{display:grid;gap:.25rem}
 .manual-clock{display:grid;gap:.3rem}
 .time-parts{display:flex;align-items:center;gap:.1rem;border:1px solid var(--line);border-radius:.55rem;background:#fff}
 #manual .time-parts select{appearance:none;min-height:2.375rem;width:2.6rem;border:0;padding:.25rem;text-align:center;font-weight:700;background:transparent}
-#now{min-height:1.7rem;padding:5px 8px;border:0;border-radius:6px;background:rgba(23,33,43,.08);color:var(--muted);font-size:.75rem;font-weight:700}
-#manual .primary{min-height:2.5rem;padding:0 16px;border:0;border-radius:12px;background:#17212b}
+#now{min-height:1.7rem;padding:.15rem .5rem;background:#edeae6;font-size:.875rem}
+#manual .primary{min-height:2.5rem}
 #fields:not(:empty){margin-top:.5rem;display:flex;gap:.5rem;flex-wrap:wrap}
 #fields > input[type=text],.vitals{width:100%}
 .vitals{display:grid;gap:.45rem;font-size:.875rem}
@@ -105,16 +105,16 @@ dialog{color:inherit;max-width:calc(100% - 2rem)}
 dialog::backdrop{background:#090e13b5}
 #rhythmDialog{width:min(25rem,calc(100% - 2rem));text-align:center}
 #options{display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch}
-#options button,#medAlertAck{padding:14px;border-radius:12px;font-weight:800}
+#options button{font-weight:800}
 #options [data-tone]{color:#fff;border:0}
 #options [data-tone="shock"]{background:linear-gradient(135deg,#8b0d21,#c12633)}
 #options [data-tone="noShock"]{background:linear-gradient(135deg,#202735,#34455f)}
-#options button:last-child{padding:12px;border:0;border-radius:0;background:transparent;color:var(--muted);font-weight:700}
+#options button:last-child{background:transparent;color:var(--muted);border:0}
 .rhythm-mark{margin-inline-start:.3em}
 #medAlert{width:min(25rem,calc(100% - 2rem));text-align:center}
 #medAlert::backdrop{background:rgba(23,33,43,.5)}
 #medAlertStatus{color:#8b0d21;font-size:2rem;font-weight:900;margin:.5rem 0 1rem}
-#medAlertAck{width:100%;border:0;background:linear-gradient(135deg,#17212b,#34455f)}
+#medAlertAck{width:100%}
 @media(max-width:575px){
   header{grid-template-columns:1fr}
   .actions{grid-template-columns:repeat(2,minmax(0,1fr))}
